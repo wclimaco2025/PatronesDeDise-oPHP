@@ -1,0 +1,17 @@
+{
+    "name": "climaco/guiaejercicios",
+    "description": "guia de ejercicios sobre patrones de diseño",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Climaco\\Guiaejercicios\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "wclimaco2025",
+            "email": "william.climaco@outlook.com"
+        }
+    ],
+    "require": {}
+}
