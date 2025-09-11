@@ -55,7 +55,7 @@ class Skeleton implements IMoves
 
     public function defense()
     {
-        // Implement defense logic here
+        return "El esqueleto se defiende";
     }
 
     public function moveFordward()

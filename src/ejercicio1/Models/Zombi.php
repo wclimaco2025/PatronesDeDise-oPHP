@@ -57,27 +57,27 @@ class Zombi implements IMoves
 
     public function defense()
     {
-        // Implement defense logic here
+       return "El Zombi se defiende"; 
     }
 
-    public function moveFordward()
+   public function moveFordward()
     {
-        // Implement move forward logic here
+        return "El Zombi avanza " .  $this->velocidad . " pasos";
     }
 
     public function moveBack()
     {
-        // Implement move back logic here
+        return "El Zombi retrocede " .  $this->velocidad . " pasos";
     }
 
     public function moveLeft()
     {
-        // Implement move left logic here
+        return "El Zombi se mueve a la izquierda " .  $this->velocidad . " pasos";
     }
 
     public function moveRight()
     {
-        // Implement move right logic here
+        return "El Zombi se mueve a la derecha " .  $this->velocidad . " pasos";
     }
 
 }
